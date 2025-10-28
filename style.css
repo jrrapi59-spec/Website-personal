@@ -1,0 +1,52 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F8F4E3; /* Warna krem muda */
+    color: #4A4A4A;
+}
+
+header {
+    background-color: #6F4E37; /* Cokelat kopi */
+    color: white;
+    padding: 15px 20px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 0 5px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover, nav a.active {
+    background-color: #8C6A5A; /* Cokelat sedikit lebih terang untuk hover/aktif */
+}
+
+main {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background-color: #4A4A4A;
+    color: white;
+    margin-top: 30px;
+}
+/* Anda bisa menambahkan gaya untuk formulir dan elemen lain di sini */
